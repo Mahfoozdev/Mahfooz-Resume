@@ -511,7 +511,7 @@ const ResumePDF: React.FC<ResumePDFProps> = ({
               {renderBulletPoints(formData.experience2.details)}
             </View>
           </View>
-          {/* Experience 4 */}
+          {/* Experience 3 */}
           <View style={styles.experienceItem}>
             <View style={styles.experienceHeader}>
               <Text
@@ -554,7 +554,7 @@ const ResumePDF: React.FC<ResumePDFProps> = ({
             </View>
           </View>
 
-           {/* Experience 3 */}
+           {/* Experience 4 */}
           <View style={styles.experienceItem}>
             <View style={styles.experienceHeader}>
               <Text
@@ -571,7 +571,7 @@ const ResumePDF: React.FC<ResumePDFProps> = ({
                   { fontFamily: getFontFamily() },
                 ]}
               >
-                {formData.experience3.period}
+                {formData.experience4.period}
               </Text>
             </View>
             <View style={styles.experienceSubheader}>
