@@ -222,8 +222,8 @@ Designed and implemented scalable RESTful APIs and backend services with Laravel
 Built production-ready frontend applications using React.js and TypeScript with reusable component architecture, responsive interfaces, API integration, and modern frontend practices.
 Implemented real-time communication and live application features using Laravel Reverb, Laravel Echo, Pusher, and WebSockets.
 Integrated payment gateways including Cybersource, Stripe, and HBL Payment Gateway for secure payment and transaction workflows.
-Worked on PayTime, a fintech payroll platform for managing employee salary data throughout the fiscal year, payroll generation, salary slips, allowances, custom allowances, EOBI, PF, UPF, schemes, and attendance management.
-Implemented attendance-based salary deductions in PayTime according to configurable company rules and payroll workflows.
+Worked on PayTime, a fintech payroll platform for managing employee salary data throughout the fiscal year, payroll generation, salary slips, allowances, custom allowances, EOSB, and attendance management.
+Implemented attendance-based salary deduction mechanisms and integrated PayTime with ZKTeco biometric attendance devices through cloud connectivity, supporting configurable company policies and automated payroll workflows.
 Built the PayTime AI chatbot using n8n, Ollama, PostgreSQL, pgvector, embeddings, vector search, and Retrieval-Augmented Generation (RAG) for context-aware responses and AI-powered business workflows.
 Designed AI agent workflows using n8n and Ollama, integrating LLM processing, data retrieval, vector search, backend services, automation, and multi-step processing.
 Led development of Compito, a marketplace connecting customers with skilled workers, including profiles, communication, service requests, offers, payment workflows, and real-time interactions.
